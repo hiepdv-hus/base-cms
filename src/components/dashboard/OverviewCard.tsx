@@ -1,5 +1,4 @@
-import React from 'react';
-
+import type { JSX } from "react";
 type OverviewCardProps = {
 	title: string;
 	value: string | number;
@@ -7,9 +6,9 @@ type OverviewCardProps = {
 
 export default function OverviewCard({ title, value }: OverviewCardProps): JSX.Element {
 	return (
-		<div style={{ border: '1px solid #e5e7eb', borderRadius: 8, padding: 16 }}>
-			<div style={{ color: '#6b7280', marginBottom: 8 }}>{title}</div>
-			<div style={{ fontSize: 24, fontWeight: 700 }}>{value}</div>
+		<div className="border border-gray-200 rounded-md p-4">
+			<div className="text-gray-500 mb-2">{title}</div>
+			<div className="text-2xl font-bold">{value}</div>
 		</div>
 	);
 }
